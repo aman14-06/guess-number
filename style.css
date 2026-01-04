@@ -1,0 +1,43 @@
+#main {
+    height: 60vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#result {
+    margin-top: 20px;
+}
+
+.result-type {
+    padding-top: 15px;
+    display: none;
+    font-style: italic;
+}
+
+#result p1,p2 {
+    color: rgb(240, 12, 12);
+}
+
+#result p3 {
+    color: rgb(7, 245, 71);
+}
+
+#result h3 {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+#reset-btn { 
+    color: blue;
+}
+
+#game-over{
+    justify-content: center;
+    align-items: center;
+    display: none; 
+    font-style: oblique;
+    color: crimson;
+}
